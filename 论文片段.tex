@@ -1,0 +1,200 @@
+\section{基于个体历史与GLM融合的NIPT检测时点风险建模}
+
+\subsection{问题描述与符号说明}
+针对某一孕妇个体（编号记作 $i$），在给定检测时点（孕周天数）$t$ 与其体重指数 $\mathrm{BMI}_i$ 的条件下，我们希望刻画该时点 Y 染色体浓度 $V_{i,t}\in(0,1)$ 低于临界阈值 $v_0=0.04$ 的概率，以作为“早检风险”的量化指标。
+本文进一步对“不健康胎儿”的“晚检惩罚”进行建模，并在组层面（按 BMI 连续分组）联合优化单一检测时点以最小化总体风险。
+
+主要符号如下：
+\begin{itemize}
+  \item $t$：检测时点（单位：天），亦可换算为周 $t/7$。
+  \item $\mathrm{BMI}_i$：个体 $i$ 的 BMI（原始量纲）。
+  \item $V_{i,t}\in(0,1)$：时点 $t$ 的 Y 染色体浓度。
+  \item $v_0=0.04$：合格阈值。
+  \item $\mathcal{H}_i=\{v_{i,1},\dots,v_{i,n_i}\}$：个体 $i$ 的历史 Y 浓度观测集合。
+  \item $\lambda_1,\lambda_2>0$：早检风险与晚检风险的权重。
+\end{itemize}
+
+\subsection{模型建立}
+\subsubsection{GLM 期望函数（给定）}
+根据第一问已拟合得到的广义线性模型（GLM）关系，记
+\begin{equation}
+  \mathrm{logit}\big(\mathbb{E}[V_{i,t}]\big)
+  \;=\; \beta_0 + \beta_1\,t + \beta_2\,\mathrm{BMI}_i
+  + \beta_3\,t^2 + \beta_4\,\mathrm{BMI}_i^2 + \beta_5\,t\,\mathrm{BMI}_i,
+  \label{eq:glm-logit}
+\end{equation}
+其中
+$(\beta_0,\beta_1,\beta_2,\beta_3,\beta_4,\beta_5)
+=(-2.4885,\,0.0579,\,-0.0750,\,0.0241,\,-0.0269,\,0.0265)$。
+由此可得
+\begin{equation}
+  m^{\mathrm{glm}}_{i}(t)
+  \;=\; \sigma\!\left(\beta_0 + \beta_1\,t + \beta_2\,\mathrm{BMI}_i
+  + \beta_3\,t^2 + \beta_4\,\mathrm{BMI}_i^2 + \beta_5\,t\,\mathrm{BMI}_i\right),
+  \quad
+  \sigma(x)=\frac{1}{1+e^{-x}}.
+  \label{eq:glm-mean}
+\end{equation}
+
+\subsubsection{历史观测的 Beta 先验拟合}
+将个体 $i$ 的历史观测 $\mathcal{H}_i$ 拟合为 Beta 分布
+$\mathrm{Beta}(\alpha_i,\beta_i)$。采用矩法（Method of Moments）：
+设样本均值与方差为
+\[
+  \bar v_i \;=\; \frac{1}{n_i}\sum_{k=1}^{n_i} v_{i,k},
+  \qquad
+  s_i^2 \;=\; \frac{1}{n_i-1}\sum_{k=1}^{n_i} \left(v_{i,k}-\bar v_i\right)^2,
+\]
+若 $s_i^2$ 足够大，则
+\begin{equation}
+  \alpha_i
+  \;=\; \bar v_i\Bigg(\frac{\bar v_i(1-\bar v_i)}{s_i^2}-1\Bigg),
+  \qquad
+  \beta_i
+  \;=\; (1-\bar v_i)\Bigg(\frac{\bar v_i(1-\bar v_i)}{s_i^2}-1\Bigg).
+  \label{eq:beta-moments}
+\end{equation}
+当 $n_i$ 较小或 $s_i^2$ 极小导致数值不稳定时，采用等效浓度
+$C_i=\max(C_{\min},\,c\cdot n_i)$ 的平滑先验
+\begin{equation}
+  \alpha_i=\bar v_i\,C_i,\qquad \beta_i=(1-\bar v_i)\,C_i,
+  \label{eq:beta-smoothing}
+\end{equation}
+其中 $C_{\min}>0$ 与 $c>0$ 为经验常数，用于避免退化情形。
+
+\subsubsection{GLM 与历史先验的融合}
+为兼顾 GLM 的时点结构与个体历史，采用凸组合的期望融合：
+\begin{equation}
+  m^{\ast}_{i}(t)
+  \;=\; w_i\, m^{\mathrm{glm}}_{i}(t) \;+\; (1-w_i)\,\bar v_i,
+  \qquad
+  w_i \;=\; \frac{1}{1+n_i}.
+  \label{eq:mean-fuse}
+\end{equation}
+融合后的等效浓度取
+\begin{equation}
+  C_i^{\ast} \;=\; \max\!\big(C_{\min},\,\kappa\,n_i\big),
+  \label{eq:conc}
+\end{equation}
+从而得到等效 Beta 参数
+\begin{equation}
+  \alpha_i^{\ast}(t) \;=\; m^{\ast}_{i}(t)\,C_i^{\ast},
+  \qquad
+  \beta_i^{\ast}(t) \;=\; \big(1-m^{\ast}_{i}(t)\big)\,C_i^{\ast}.
+  \label{eq:beta-fused}
+\end{equation}
+
+\subsubsection{“早检风险”概率}
+在给定 $(t,\mathrm{BMI}_i)$ 条件下，定义个体 $i$ 的早检风险为
+\begin{equation}
+  R^{\mathrm{early}}_{i}(t)
+  \;=\; \mathbb{P}\!\left(V_{i,t}<v_0\right)
+  \;\approx\; F_{\mathrm{Beta}}\!\big(v_0;\,\alpha_i^{\ast}(t),\,\beta_i^{\ast}(t)\big),
+  \label{eq:early-risk}
+\end{equation}
+其中 $F_{\mathrm{Beta}}(\cdot;\alpha,\beta)$ 为 Beta 分布的累积分布函数（CDF）。
+
+\subsubsection{“晚检风险”权重}
+沿用任务背景中对不健康胎儿的“晚检惩罚”定义：给定个体 $i$ 的临界时间
+$t_{i}^{\mathrm{crit}}$（$V$ 首次稳定跨越 $v_0$ 的经验近似时点，依据历史+GLM 搜索得到），若
+$t>t_{i}^{\mathrm{crit}}$ 且胎儿为不健康（记指示变量 $I_i^{\mathrm{unhealthy}}=1$），则施加分段线性权重
+\begin{equation}
+  w^{\mathrm{late}}(t)\;=\;
+  \begin{cases}
+    1, & t/7 \le 12,\\[2pt]
+    1 + \dfrac{t/7-12}{28-12}\,\times(3-1), & 12 < t/7 < 28,\\[6pt]
+    3, & t/7 \ge 28.
+  \end{cases}
+  \label{eq:late-weight}
+\end{equation}
+从而个体 $i$ 的晚检风险定义为
+\begin{equation}
+  R^{\mathrm{late}}_{i}(t)
+  \;=\; I_i^{\mathrm{unhealthy}}\cdot \mathbf{1}\!\left\{t>t_{i}^{\mathrm{crit}}\right\}
+  \cdot w^{\mathrm{late}}(t).
+  \label{eq:late-risk}
+\end{equation}
+
+\subsubsection{个体与组层面的总体风险}
+个体总体风险为加权和：
+\begin{equation}
+  R_{i}(t) \;=\; \lambda_1\,R^{\mathrm{early}}_{i}(t) \;+\; \lambda_2\,R^{\mathrm{late}}_{i}(t).
+  \label{eq:indiv-risk}
+\end{equation}
+对某一 BMI 组 $\mathcal{G}$（由连续分位区间划分得到），在单一检测时点 $t$ 下的组风险为
+\begin{equation}
+  \mathcal{R}_{\mathcal{G}}(t)
+  \;=\; \sum_{i\in\mathcal{G}} R_{i}(t)
+  \;=\; \lambda_1 \sum_{i\in\mathcal{G}} R^{\mathrm{early}}_{i}(t)
+       + \lambda_2 \sum_{i\in\mathcal{G}} R^{\mathrm{late}}_{i}(t).
+  \label{eq:group-risk}
+\end{equation}
+
+\subsection{模型分析}
+\paragraph{合理性.}
+式\eqref{eq:glm-mean} 提供了 $V_{i,t}$ 在 $(t,\mathrm{BMI}_i)$ 条件下的结构化均值；
+式\eqref{eq:beta-moments}--\eqref{eq:beta-smoothing} 以个体历史不确定性刻画其波动与个体差异；
+式\eqref{eq:mean-fuse}--\eqref{eq:beta-fused} 将两者融合为时点相关的 Beta 分布近似，从而可闭式计算
+$R^{\mathrm{early}}_{i}(t)$（式\eqref{eq:early-risk}）。
+晚检权重（式\eqref{eq:late-weight}）反映“过晚诊断”的线性加重原则，仅对不健康胎儿生效（式\eqref{eq:late-risk}）。
+
+\paragraph{单调性与可解释性.}
+当 $t$ 增大且 $m^{\mathrm{glm}}_{i}(t)$ 增大时，融合均值 $m_i^\ast(t)$ 上升，
+$F_{\mathrm{Beta}}(v_0; \alpha_i^\ast(t),\beta_i^\ast(t))$ 通常下降（早检风险降低），
+与医学直觉一致。晚检部分随 $t$ 增大而非减（若越过临界且不健康），起到对“过晚检测”的抑制。
+
+\paragraph{鲁棒性.}
+当历史样本数 $n_i$ 较大时，权重 $w_i=1/(1+n_i)$ 减小，模型更依赖个体历史；
+当 $n_i$ 较小或样本方差极小不稳定时，等效浓度 $C_i^\ast$ 的下界和平滑（式\eqref{eq:conc}）避免退化，保证数值稳定。
+
+\subsection{模型求解}
+\subsubsection{可行域与目标}
+对给定 BMI 组 $\mathcal{G}$，将可行时域限定为该组内全部个体观测孕周的联合范围
+\begin{equation}
+  t\in\big[t_{\min},\,t_{\max}\big]
+  \;\triangleq\;
+  \Big[\min_{i\in\mathcal{G}}\min(\mathrm{GA}\_i),\,
+       \max_{i\in\mathcal{G}}\max(\mathrm{GA}\_i)\Big].
+  \label{eq:feasible}
+\end{equation}
+优化问题为
+\begin{equation}
+  \min_{t\in[t_{\min},\,t_{\max}]}\ \ \mathcal{R}_{\mathcal{G}}(t)
+  \;=\; \lambda_1 \sum_{i\in\mathcal{G}} F_{\mathrm{Beta}}\!\big(v_0;\,\alpha_i^{\ast}(t),\,\beta_i^{\ast}(t)\big)
+       + \lambda_2 \sum_{i\in\mathcal{G}} R^{\mathrm{late}}_{i}(t).
+  \label{eq:opt}
+\end{equation}
+
+\subsubsection{数值求解方法}
+由于 $\mathcal{R}_{\mathcal{G}}(t)$ 为单变量分段平滑目标，可采用带界一维搜索（如黄金分割/Bounded Brent 法）求解最优 $t^\star$：
+\begin{equation}
+  t^\star \;=\; \arg\min_{t\in[t_{\min},\,t_{\max}]}\ \mathcal{R}_{\mathcal{G}}(t).
+  \label{eq:opt-solution}
+\end{equation}
+实现中可调用 \texttt{scipy.optimize.minimize\_scalar(method=``bounded'')} 完成。
+
+\subsubsection{算法步骤（摘要）}
+\begin{enumerate}
+  \item 数据预处理：对输入数据反标准化得到原始 $\mathrm{GA},\mathrm{BMI}$；分个体汇总历史 $\mathcal{H}_i$。
+  \item 组构建：按个体 BMI 的分位数构建连续 BMI 组 $\mathcal{G}$。
+  \item 对组内每个 $i$：拟合历史 Beta 先验（式\eqref{eq:beta-moments} 或式\eqref{eq:beta-smoothing}），
+        由式\eqref{eq:glm-mean} 给出 $m^{\mathrm{glm}}_{i}(t)$，再按式\eqref{eq:mean-fuse}--\eqref{eq:beta-fused} 得到
+        $\alpha_i^\ast(t),\beta_i^\ast(t)$。
+  \item 目标函数：按式\eqref{eq:early-risk} 与式\eqref{eq:late-risk} 计算 $\mathcal{R}_{\mathcal{G}}(t)$（式\eqref{eq:group-risk}）。
+  \item 一维带界优化：在 $[t_{\min},t_{\max}]$ 上求解式\eqref{eq:opt} 得 $t^\star$（式\eqref{eq:opt-solution}）。
+\end{enumerate}
+
+\subsection{结果解释与敏感性建议}
+\paragraph{结果解释.}
+优化结果 $t^\star$ 对应该 BMI 组的推荐统一检测时点；同时可报告组内“早检概率和”与“晚检误差和”，以区分两类风险来源。
+
+\paragraph{敏感性分析.}
+建议对 $(\lambda_1,\lambda_2)$、$C_{\min},\kappa$、以及晚检权重分段点（12、28 周）做扰动，考察 $t^\star$ 稳健性；
+亦可对阈值 $v_0$（如 $0.035\sim 0.05$）做区间敏感性分析，评估推荐时点的稳定性。
+
+\subsection{假设与局限}
+\begin{itemize}
+  \item Beta 近似假设：$V_{i,t}$ 的分布用 Beta 族近似，满足 $(0,1)$ 支持，便于解析计算；若真实分布显著偏离，可考虑替换为其他单峰分布或层次模型。
+  \item 融合权重 $w_i$ 与等效浓度 $C_i^\ast$ 的经验设定带来一定主观性，可通过交叉验证或经验贝叶斯进一步校准。
+  \item 临界时间 $t_i^{\mathrm{crit}}$ 的确定采用经验搜索与 GLM 期望的阈值逼近，适合宏观策略；如需个体级精细判别，可引入序列模型进一步改进。
+\end{itemize}

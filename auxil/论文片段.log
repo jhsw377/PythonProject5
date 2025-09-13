@@ -1,0 +1,1989 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.5.12)  5 SEP 2025 14:45
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**./论文片段.tex
+(论文片段.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+论文片段.tex:1: Undefined control sequence.
+l.1 \section
+            {基于个体历史与GLM融合的NIPT检测时点风险建模}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 基 (U+57FA)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基
+                于个体历史与GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 于 (U+4E8E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于
+                   个体历史与GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 个 (U+4E2A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个
+                      体历史与GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 体 (U+4F53)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体
+                         历史与GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 历 (U+5386)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历
+                            史与GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 史 (U+53F2)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历史
+                               与GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 与 (U+4E0E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历史与
+                                  GLM融合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历史与G
+                                   LM融合的NIPT检测时点风险建模}
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+Missing character: There is no G in font nullfont!
+Missing character: There is no L in font nullfont!
+Missing character: There is no M in font nullfont!
+
+论文片段.tex:1: LaTeX Error: Unicode character 融 (U+878D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历史与GLM融
+                                        合的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 合 (U+5408)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历史与GLM融合
+                                           的NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 的 (U+7684)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 \section{基于个体历史与GLM融合的
+                                              NIPT检测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no N in font nullfont!
+Missing character: There is no I in font nullfont!
+Missing character: There is no P in font nullfont!
+Missing character: There is no T in font nullfont!
+
+论文片段.tex:1: LaTeX Error: Unicode character 检 (U+68C0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...on{基于个体历史与GLM融合的NIPT检
+                                                  测时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 测 (U+6D4B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...基于个体历史与GLM融合的NIPT检测
+                                                  时点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 时 (U+65F6)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...于个体历史与GLM融合的NIPT检测时
+                                                  点风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 点 (U+70B9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...个体历史与GLM融合的NIPT检测时点
+                                                  风险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 风 (U+98CE)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...体历史与GLM融合的NIPT检测时点风
+                                                  险建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 险 (U+9669)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...历史与GLM融合的NIPT检测时点风险
+                                                  建模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 建 (U+5EFA)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...史与GLM融合的NIPT检测时点风险建
+                                                  模}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:1: LaTeX Error: Unicode character 模 (U+6A21)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 ...与GLM融合的NIPT检测时点风险建模
+                                                  }
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 1--2
+[] 
+ []
+
+论文片段.tex:3: Undefined control sequence.
+l.3 \subsection
+               {问题描述与符号说明}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 问 (U+95EE)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问
+                   题描述与符号说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 题 (U+9898)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题
+                      描述与符号说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 描 (U+63CF)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描
+                         述与符号说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 述 (U+8FF0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描述
+                            与符号说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 与 (U+4E0E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描述与
+                               符号说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 符 (U+7B26)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描述与符
+                                  号说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 号 (U+53F7)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描述与符号
+                                     说明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 说 (U+8BF4)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描述与符号说
+                                        明}
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:3: LaTeX Error: Unicode character 明 (U+660E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 \subsection{问题描述与符号说明
+                                           }
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 针 (U+9488)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针
+       对某一孕妇个体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 对 (U+5BF9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对
+          某一孕妇个体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 某 (U+67D0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某
+             一孕妇个体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 一 (U+4E00)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一
+                孕妇个体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 孕 (U+5B55)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕
+                   妇个体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 妇 (U+5987)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇
+                      个体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 个 (U+4E2A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个
+                         体（编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 体 (U+4F53)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体
+                            （编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character （ (U+FF08)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（
+                               编号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 编 (U+7F16)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（编
+                                  号记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 号 (U+53F7)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（编号
+                                     记作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 记 (U+8BB0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（编号记
+                                        作 $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 作 (U+4F5C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（编号记作
+                                            $i$），在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（编号记作 $
+                                             i$），在给定检测时点�...
+
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 4.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 4.
+
+论文片段.tex:4: LaTeX Error: Unicode character ） (U+FF09)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 针对某一孕妇个体（编号记作 $i$）
+                                                  ，在给定检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character ， (U+FF0C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...某一孕妇个体（编号记作 $i$），
+                                                  在给定检测时点（�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 在 (U+5728)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...一孕妇个体（编号记作 $i$），在
+                                                  给定检测时点（孕�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 给 (U+7ED9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...孕妇个体（编号记作 $i$），在给
+                                                  定检测时点（孕周�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 定 (U+5B9A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...妇个体（编号记作 $i$），在给定
+                                                  检测时点（孕周天�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 检 (U+68C0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...个体（编号记作 $i$），在给定检
+                                                  测时点（孕周天数�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 测 (U+6D4B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...体（编号记作 $i$），在给定检测
+                                                  时点（孕周天数）$t...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 时 (U+65F6)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...（编号记作 $i$），在给定检测时
+                                                  点（孕周天数）$t$ �...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 点 (U+70B9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...编号记作 $i$），在给定检测时点
+                                                  （孕周天数）$t$ 与�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character （ (U+FF08)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...号记作 $i$），在给定检测时点（
+                                                  孕周天数）$t$ 与其�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 孕 (U+5B55)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...记作 $i$），在给定检测时点（孕
+                                                  周天数）$t$ 与其体�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 周 (U+5468)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...作 $i$），在给定检测时点（孕周
+                                                  天数）$t$ 与其体重�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 天 (U+5929)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ... $i$），在给定检测时点（孕周天
+                                                  数）$t$ 与其体重指�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 数 (U+6570)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...$），在给定检测时点（孕周天数
+                                                  ）$t$ 与其体重指数 ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character ） (U+FF09)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�，在给定检测时点（孕周天数）
+                                                  $t$ 与其体重指数 $\m...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 与 (U+4E0E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...给定检测时点（孕周天数）$t$ 与
+                                                  其体重指数 $\mathrm{B...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 其 (U+5176)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...定检测时点（孕周天数）$t$ 与其
+                                                  体重指数 $\mathrm{BMI}...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 体 (U+4F53)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...检测时点（孕周天数）$t$ 与其体
+                                                  重指数 $\mathrm{BMI}_i$...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 重 (U+91CD)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...测时点（孕周天数）$t$ 与其体重
+                                                  指数 $\mathrm{BMI}_i$ �...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 指 (U+6307)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...时点（孕周天数）$t$ 与其体重指
+                                                  数 $\mathrm{BMI}_i$ 的�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 数 (U+6570)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...点（孕周天数）$t$ 与其体重指数
+                                                   $\mathrm{BMI}_i$ 的条�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 的 (U+7684)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...$t$ 与其体重指数 $\mathrm{BMI}_i$ 的
+                                                  条件下，我们希望�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 条 (U+6761)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ... 与其体重指数 $\mathrm{BMI}_i$ 的条
+                                                  件下，我们希望刻�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 件 (U+4EF6)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�其体重指数 $\mathrm{BMI}_i$ 的条件
+                                                  下，我们希望刻画�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 下 (U+4E0B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�体重指数 $\mathrm{BMI}_i$ 的条件下
+                                                  ，我们希望刻画该�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character ， (U+FF0C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�重指数 $\mathrm{BMI}_i$ 的条件下，
+                                                  我们希望刻画该时�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 我 (U+6211)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�指数 $\mathrm{BMI}_i$ 的条件下，我
+                                                  们希望刻画该时点 Y...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 们 (U+4EEC)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�数 $\mathrm{BMI}_i$ 的条件下，我们
+                                                  希望刻画该时点 Y �...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 希 (U+5E0C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...� $\mathrm{BMI}_i$ 的条件下，我们希
+                                                  望刻画该时点 Y 染�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 望 (U+671B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...\mathrm{BMI}_i$ 的条件下，我们希望
+                                                  刻画该时点 Y 染色�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 刻 (U+523B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...thrm{BMI}_i$ 的条件下，我们希望刻
+                                                  画该时点 Y 染色体�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 画 (U+753B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...m{BMI}_i$ 的条件下，我们希望刻画
+                                                  该时点 Y 染色体浓�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 该 (U+8BE5)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...MI}_i$ 的条件下，我们希望刻画该
+                                                  时点 Y 染色体浓度 $...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 时 (U+65F6)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ..._i$ 的条件下，我们希望刻画该时
+                                                  点 Y 染色体浓度 $V_{...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 点 (U+70B9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ... 的条件下，我们希望刻画该时点
+                                                   Y 染色体浓度 $V_{i,t...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no Y in font nullfont!
+
+论文片段.tex:4: LaTeX Error: Unicode character 染 (U+67D3)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�件下，我们希望刻画该时点 Y 染
+                                                  色体浓度 $V_{i,t}\in(0...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 色 (U+8272)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�下，我们希望刻画该时点 Y 染色
+                                                  体浓度 $V_{i,t}\in(0,1)...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 体 (U+4F53)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�，我们希望刻画该时点 Y 染色体
+                                                  浓度 $V_{i,t}\in(0,1)$ �...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 浓 (U+6D53)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�我们希望刻画该时点 Y 染色体浓
+                                                  度 $V_{i,t}\in(0,1)$ 低�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 度 (U+5EA6)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�们希望刻画该时点 Y 染色体浓度
+                                                   $V_{i,t}\in(0,1)$ 低于�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 低 (U+4F4E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...点 Y 染色体浓度 $V_{i,t}\in(0,1)$ 低
+                                                  于临界阈值 $v_0=0.04$...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 于 (U+4E8E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ... Y 染色体浓度 $V_{i,t}\in(0,1)$ 低于
+                                                  临界阈值 $v_0=0.04$ �...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 临 (U+4E34)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...染色体浓度 $V_{i,t}\in(0,1)$ 低于临
+                                                  界阈值 $v_0=0.04$ 的�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 界 (U+754C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...色体浓度 $V_{i,t}\in(0,1)$ 低于临界
+                                                  阈值 $v_0=0.04$ 的概�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 阈 (U+9608)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...体浓度 $V_{i,t}\in(0,1)$ 低于临界阈
+                                                  值 $v_0=0.04$ 的概率�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 值 (U+503C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...浓度 $V_{i,t}\in(0,1)$ 低于临界阈值
+                                                   $v_0=0.04$ 的概率，�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 的 (U+7684)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...\in(0,1)$ 低于临界阈值 $v_0=0.04$ 的
+                                                  概率，以作为“早�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 概 (U+6982)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...(0,1)$ 低于临界阈值 $v_0=0.04$ 的概
+                                                  率，以作为“早检�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 率 (U+7387)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...1)$ 低于临界阈值 $v_0=0.04$ 的概率
+                                                  ，以作为“早检风�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character ， (U+FF0C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ... 低于临界阈值 $v_0=0.04$ 的概率，
+                                                  以作为“早检风险�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 以 (U+4EE5)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�于临界阈值 $v_0=0.04$ 的概率，以
+                                                  作为“早检风险”�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 作 (U+4F5C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�临界阈值 $v_0=0.04$ 的概率，以作
+                                                  为“早检风险”的�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 为 (U+4E3A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�界阈值 $v_0=0.04$ 的概率，以作为
+                                                  “早检风险”的量�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 早 (U+65E9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�值 $v_0=0.04$ 的概率，以作为“早
+                                                  检风险”的量化指�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 检 (U+68C0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...� $v_0=0.04$ 的概率，以作为“早检
+                                                  风险”的量化指标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 风 (U+98CE)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...v_0=0.04$ 的概率，以作为“早检风
+                                                  险”的量化指标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 险 (U+9669)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...=0.04$ 的概率，以作为“早检风险
+                                                  ”的量化指标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 的 (U+7684)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ... 的概率，以作为“早检风险”的
+                                                  量化指标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 量 (U+91CF)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�概率，以作为“早检风险”的量
+                                                  化指标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 化 (U+5316)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�率，以作为“早检风险”的量化
+                                                  指标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 指 (U+6307)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�，以作为“早检风险”的量化指
+                                                  标。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 标 (U+6807)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�以作为“早检风险”的量化指标
+                                                  。
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:4: LaTeX Error: Unicode character 。 (U+3002)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 ...�作为“早检风险”的量化指标。
+                                                  
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 本 (U+672C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本
+       文进一步对“不健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 文 (U+6587)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文
+          进一步对“不健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 进 (U+8FDB)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进
+             一步对“不健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 一 (U+4E00)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一
+                步对“不健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 步 (U+6B65)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步
+                   对“不健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 对 (U+5BF9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对
+                      “不健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 不 (U+4E0D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对“不
+                            健康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 健 (U+5065)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对“不健
+                               康胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 康 (U+5EB7)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对“不健康
+                                  胎儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 胎 (U+80CE)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对“不健康胎
+                                     儿”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 儿 (U+513F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对“不健康胎儿
+                                        ”的“晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 的 (U+7684)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 本文进一步对“不健康胎儿”的
+                                              “晚检惩罚”进行建模...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 晚 (U+665A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�进一步对“不健康胎儿”的“晚
+                                                  检惩罚”进行建模�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 检 (U+68C0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�一步对“不健康胎儿”的“晚检
+                                                  惩罚”进行建模，�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 惩 (U+60E9)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�步对“不健康胎儿”的“晚检惩
+                                                  罚”进行建模，并�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 罚 (U+7F5A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�对“不健康胎儿”的“晚检惩罚
+                                                  ”进行建模，并在�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 进 (U+8FDB)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�不健康胎儿”的“晚检惩罚”进
+                                                  行建模，并在组层�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 行 (U+884C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�健康胎儿”的“晚检惩罚”进行
+                                                  建模，并在组层面�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 建 (U+5EFA)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�康胎儿”的“晚检惩罚”进行建
+                                                  模，并在组层面（�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 模 (U+6A21)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�胎儿”的“晚检惩罚”进行建模
+                                                  ，并在组层面（按 B...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character ， (U+FF0C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�儿”的“晚检惩罚”进行建模，
+                                                  并在组层面（按 BMI ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 并 (U+5E76)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�”的“晚检惩罚”进行建模，并
+                                                  在组层面（按 BMI 连...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 在 (U+5728)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�的“晚检惩罚”进行建模，并在
+                                                  组层面（按 BMI 连续...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 组 (U+7EC4)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�“晚检惩罚”进行建模，并在组
+                                                  层面（按 BMI 连续分...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 层 (U+5C42)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�晚检惩罚”进行建模，并在组层
+                                                  面（按 BMI 连续分组...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 面 (U+9762)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�检惩罚”进行建模，并在组层面
+                                                  （按 BMI 连续分组）...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character （ (U+FF08)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�惩罚”进行建模，并在组层面（
+                                                  按 BMI 连续分组）联...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 按 (U+6309)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...�罚”进行建模，并在组层面（按
+                                                   BMI 连续分组）联合...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no B in font nullfont!
+Missing character: There is no M in font nullfont!
+Missing character: There is no I in font nullfont!
+
+论文片段.tex:5: LaTeX Error: Unicode character 连 (U+8FDE)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��行建模，并在组层面（按 BMI 连
+                                                  续分组）联合优化�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 续 (U+7EED)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��建模，并在组层面（按 BMI 连续
+                                                  分组）联合优化单�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 分 (U+5206)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��模，并在组层面（按 BMI 连续分
+                                                  组）联合优化单一�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 组 (U+7EC4)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��，并在组层面（按 BMI 连续分组
+                                                  ）联合优化单一检�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character ） (U+FF09)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��并在组层面（按 BMI 连续分组）
+                                                  联合优化单一检测�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 联 (U+8054)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��在组层面（按 BMI 连续分组）联
+                                                  合优化单一检测时�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 合 (U+5408)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��组层面（按 BMI 连续分组）联合
+                                                  优化单一检测时点�...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+论文片段.tex:5: LaTeX Error: Unicode character 优 (U+4F18)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 ...��层面（按 BMI 连续分组）联合优
+                                                  化单一检测时点以�...
+(That makes 100 errors; please try again.) 
+Here is how much of TeX's memory you used:
+ 123 strings out of 474486
+ 1288 string characters out of 5760158
+ 1924542 words of memory out of 5000000
+ 22507 multiletter control sequences out of 15000+600000
+ 558069 words of font info for 36 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 18i,2n,20p,348b,57s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+论文片段.tex:5:  ==> Fatal error occurred, no output PDF file produced!

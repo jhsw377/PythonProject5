@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 
+
 def generate_sample_results():
     """生成示例结果"""
     print("生成示例结果...")
